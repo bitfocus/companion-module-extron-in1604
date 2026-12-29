@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "extron-in1604",
+	"name": "extron-in1604",
+	"shortname": "IN1604",
+	"description": "Switches inputs on Extron IN1604, IN1606 and IN1608 scalers",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-extron-in1604.git",
+	"bugs": "https://github.com/bitfocus/companion-module-extron-in1604/issues",
+	"maintainers": [
+		{
+			"name": "Jeffrey Davidsz",
+			"email": "jeffrey.davidsz@vicreo.eu"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Extron",
+	"products": ["IN1604", "IN1606", "IN1608"],
+	"keywords": ["Switcher", "Scaler"]
+}
